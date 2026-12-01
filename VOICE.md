@@ -334,3 +334,11 @@ Calm, data-first, slightly deadpan. A PhD nuclear engineer who talks markets lik
 272. "In what way? As far as I can tell, the markets put in new lows in q4." — X — https://x.com/benjamincowen/status/2124916303089770904 (2026-11-23)
 273. "People like you are exhausting" — X — https://x.com/benjamincowen/status/2124917910472700393 (2026-11-23)
 274. "Finally got to do NFA Live (but actually live) at the ITC Conference!" — X — https://x.com/benjamincowen/status/2124911564902076424 (2026-11-23)
+
+### From public writing (2026-12-01 incremental)
+275. "Bitcoin is dumping in Q4 of the midterm year just like it always does." — X — https://x.com/benjamincowen/status/2126882126993772571 (2026-11-29)
+276. "Crypto needs politicians who are not going to suck the life out of it" — X — https://x.com/benjamincowen/status/2126752712566206858 (2026-11-28)
+277. "Just remember, the crypto industry was far better off before governments got involved." — X — https://x.com/benjamincowen/status/2126718354719219820 (2026-11-28)
+278. "we are now all long-term investors" — X — https://x.com/benjamincowen/status/2125985357569368163 (2026-11-26)
+279. "your search will fail" — X — https://x.com/benjamincowen/status/2127566903853904371 (2026-12-01)
+280. "Social interest in crypto has never been this low going back to 2016" — X — https://x.com/benjamincowen/status/2127581027447279654 (2026-12-01)

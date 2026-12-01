@@ -218,3 +218,9 @@ Durable public positions, in my own framing. Levels and calls are dated; markets
 ### From public writing (2026-11-24 incremental)
 - Hosted the first Investing Through the Cycles (ITC) conference in Miami Nov 21-22 (speakers included Michael Saylor, Mark Yusko, Guy Turner, Grant Cardone); thanked attendees who travelled worldwide (X 2026-11-21/23, https://x.com/benjamincowen/status/2124735835828289550).
 - Posted 'Bitcoin: The Lower Low' (X 2026-11-21) and, when challenged, said the markets put in new lows in Q4 (X 2026-11-23); shrugs off critics with humour and short replies to people he finds exhausting.
+
+### From public writing (2026-12-01 incremental)
+- Bitcoin dumping in Q4 of a midterm year is normal; on-chain risk typically resets near the end of the midterm year (X 2026-11-29)
+- Bitcoin normally bottoms after metals like gold and silver; base case is it drops while metals drop; realized price matters, past bear markets bottomed below it (X 2026-11-25)
+- Crypto was better off before governments got involved; wants politicians who won't drain it (X 2026-11-28)
+- Social interest in crypto is the lowest since 2016 by his metrics (X 2026-12-01)
