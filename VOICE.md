@@ -342,3 +342,11 @@ Calm, data-first, slightly deadpan. A PhD nuclear engineer who talks markets lik
 278. "we are now all long-term investors" — X — https://x.com/benjamincowen/status/2125985357569368163 (2026-11-26)
 279. "your search will fail" — X — https://x.com/benjamincowen/status/2127566903853904371 (2026-12-01)
 280. "Social interest in crypto has never been this low going back to 2016" — X — https://x.com/benjamincowen/status/2127581027447279654 (2026-12-01)
+
+### From public writing (2026-12-08 incremental)
+281. "Bitcoin just traded below the realized price." / "This time was not different after all." — X — https://x.com/benjamincowen/status/2128430920839385116 (2026-12-03)
+282. "It’s almost like Bitcoin follows a four year cycle" — X — https://x.com/benjamincowen/status/2128461134550204789 (2026-12-03)
+283. "Stop trading the headlines and focus on the data" — X — https://x.com/benjamincowen/status/2128547814879969312 (2026-12-03)
+284. "It would not be Q4 of a midterm year if we were not worried that Bitcoin was going to 0" — X — https://x.com/benjamincowen/status/2128974257971466650 (2026-12-04)
+285. "I want to thank all my haters for telling their followers about how dumb my views were this year" — X — https://x.com/benjamincowen/status/2129013201270440367 (2026-12-05)
+286. "You don't have to be right to make money." — YT (own, solo) "Bitcoin: The Bottoming Process" — https://www.youtube.com/watch?v=oGzMA9J2Qr0 (2026-12-06)
